@@ -1,8 +1,8 @@
 TODO
 
 1. Include Redux
-2. Add Header
-3. Add Sidebar
+2. **Add Header** done
+3. **Add Sidebar** done
 4. Add Footer
 5. Create Angular Route
     - Create sub Menubar
